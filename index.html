@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Percorso Accademico — Roberto Oyaizu</title>
+  <style>
+    :root {
+      --primary: #1e293b;
+      --accent: #2563eb;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --text: #334155;
+      --muted: #64748b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    h1 {
+      color: var(--primary);
+      font-size: 1.85rem;
+      margin-bottom: 0.75rem;
+    }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+    .skill-tag {
+      background: #eff6ff;
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid #bfdbfe;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    h2 {
+      color: var(--primary);
+      font-size: 1.4rem;
+      margin-bottom: 0.5rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      color: var(--primary);
+      font-size: 1.1rem;
+      margin: 1.5rem 0 0.75rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+    }
+    th, td {
+      padding: 0.75rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background-color: #f1f5f9;
+      color: var(--primary);
+      font-weight: 600;
+    }
+    tr:hover td {
+      background-color: #f8fafc;
+    }
+    .center { text-align: center; }
+    .grade {
+      display: inline-block;
+      background: #dcfce7;
+      color: #166534;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+    }
+    @media (max-width: 600px) {
+      th, td { padding: 0.6rem 0.5rem; font-size: 0.85rem; }
+      header, section { padding: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎓 Percorso Accademico — Roberto Oyaizu</h1>
+      <p style="color: var(--muted);">Piano di studi universitario in ambito economico, strategico, finanziario e manageriale.</p>
+      <div class="skills">
+        <span class="skill-tag">Corporate Strategy</span>
+        <span class="skill-tag">Finanza Aziendale</span>
+        <span class="skill-tag">Business Data Science</span>
+        <span class="skill-tag">Innovation Management</span>
+        <span class="skill-tag">Controllo di Gestione</span>
+        <span class="skill-tag">Diritto Commerciale</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>🏛️ Laurea Magistrale in Direzione d'Impresa, Marketing e Strategia (LM-77 R)</h2>
+      <div class="meta">
+        <strong>Ateneo:</strong> Università degli Studi di Torino — Dipartimento di Management "Valter Cantino"<br>
+        <strong>Percorso:</strong> Business Management &nbsp;|&nbsp; <strong>Stato:</strong> In corso (59 / 125 CFU conseguiti)
+      </div>
+
+      <h3>Esami Superati</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Insegnamento</th>
+            <th class="center">CFU</th>
+            <th class="center">Voto</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Economia Industriale e Manageriale</td><td class="center">12</td><td class="center"><span class="grade">30 e lode</span></td></tr>
+          <tr><td>Finanza Aziendale - Corso Avanzato</td><td class="center">10</td><td class="center"><span class="grade">30 e lode</span></td></tr>
+          <tr><td>Business Data Science</td><td class="center">6</td><td class="center"><span class="grade">30 e lode</span></td></tr>
+          <tr><td>Corporate Strategy</td><td class="center">5</td><td class="center"><span class="grade">30</span></td></tr>
+          <tr><td>Modelli di Business</td><td class="center">5</td><td class="center"><span class="grade">30</span></td></tr>
+          <tr><td>Diritto Commerciale II</td><td class="center">6</td><td class="center"><span class="grade">29</span></td></tr>
+          <tr><td>Diritto degli Enti del Terzo Settore</td><td class="center">5</td><td class="center"><span class="grade">28</span></td></tr>
+          <tr><td>Innovation Management e Digital Transformation</td><td class="center">10</td><td class="center"><span class="grade">26</span></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>🎓 Laurea Triennale in Economia e Management (L-18)</h2>
+      <div class="meta">
+        <strong>Ateneo:</strong> Università degli Studi di Roma "Tor Vergata"<br>
+        <strong>Curriculum:</strong> Management &nbsp;|&nbsp; <strong>Stato:</strong> Conseguita (180 CFU)
+      </div>
+
+      <h3>1° Anno</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Insegnamento</th>
+            <th class="center">CFU</th>
+            <th class="center">Semestre</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Matematica Generale</td><td class="center">12</td><td class="center">I - II</td></tr>
+          <tr><td>Economia Aziendale</td><td class="center">9</td><td class="center">I</td></tr>
+          <tr><td>Microeconomia</td><td class="center">9</td><td class="center">I - II</td></tr>
+          <tr><td>Istituzioni di Diritto Privato</td><td class="center">9</td><td class="center">II</td></tr>
+          <tr><td>Istituzioni di Diritto Pubblico</td><td class="center">6</td><td class="center">II</td></tr>
+          <tr><td>Lingua Inglese (Livello B1)</td><td class="center">6</td><td class="center">I</td></tr>
+          <tr><td>Informatica</td><td class="center">3</td><td class="center">II</td></tr>
+        </tbody>
+      </table>
+
+      <h3>2° Anno</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Insegnamento</th>
+            <th class="center">CFU</th>
+            <th class="center">Semestre</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Statistica</td><td class="center">9</td><td class="center">I</td></tr>
+          <tr><td>Macroeconomia</td><td class="center">9</td><td class="center">I</td></tr>
+          <tr><td>Diritto Commerciale</td><td class="center">9</td><td class="center">I</td></tr>
+          <tr><td>Economia e Gestione delle Imprese</td><td class="center">9</td><td class="center">I - II</td></tr>
+          <tr><td>Contabilità e Bilancio</td><td class="center">9</td><td class="center">II</td></tr>
+          <tr><td>Matematica Finanziaria</td><td class="center">6</td><td class="center">II</td></tr>
+          <tr><td>Organizzazione Aziendale</td><td class="center">6</td><td class="center">II</td></tr>
+        </tbody>
+      </table>
+
+      <h3>3° Anno &amp; Altre Attività</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Insegnamento</th>
+            <th class="center">CFU</th>
+            <th class="center">Semestre</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Economia e Gestione dell'Innovazione</td><td class="center">9</td><td class="center">I</td></tr>
+          <tr><td>Diritto del Lavoro</td><td class="center">9</td><td class="center">I</td></tr>
+          <tr><td>Politica Economica</td><td class="center">9</td><td class="center">II</td></tr>
+          <tr><td>Economia degli Intermediari Finanziari</td><td class="center">6</td><td class="center">I</td></tr>
+          <tr><td>Marketing</td><td class="center">9</td><td class="center">I - II</td></tr>
+          <tr><td>Economia e Gestione delle Imprese Commerciali</td><td class="center">6</td><td class="center">II</td></tr>
+          <tr><td>Finanza Aziendale</td><td class="center">6</td><td class="center">II</td></tr>
+          <tr><td>Insegnamenti a scelta dello studente</td><td class="center">12</td><td class="center">II - III Anno</td></tr>
+          <tr><td>Prova Finale</td><td class="center">3</td><td class="center">II</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+</body>
+</html>
